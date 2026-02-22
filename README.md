@@ -40,8 +40,8 @@ The following steps outline how to replicate the project environment for local d
 ### 1. Clone the Repository
 Clone the project repository to your local machine:
 ```bash
-git clone https://github.com/kartsahu/expertadvisor.git
-cd expertadvisor
+git clone https://github.com/sharad28/ExpertInsight-AI
+cd ExpertInsight-AI
 ```
 
 ### 2. Set Up the Conda Environment
